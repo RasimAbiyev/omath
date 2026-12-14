@@ -32,4 +32,4 @@ def load(lesson_id, lang="en"):
 
 def ready_ids():
     base = DATA / "lessons" / "en"
-    return sorted(str(p.relative_to(base).with_suffix("")) for p in base.rglob("*.md"))
+    return sorted(p.relative_to(base).with_suffix("").as_posix() for p in base.rglob("*.md"))

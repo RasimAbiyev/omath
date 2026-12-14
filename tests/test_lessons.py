@@ -29,3 +29,7 @@ def test_roadmap_unique_and_covers_lessons():
     ids = [m["id"] for t in lessons.roadmap()["tracks"] for m in t["modules"]]
     assert len(ids) == len(set(ids))
     assert set(lessons.ready_ids()) <= set(ids)
+
+
+def test_ids_use_forward_slashes():
+    assert all("\\" not in i for i in lessons.ready_ids())
