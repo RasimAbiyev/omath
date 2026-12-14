@@ -1,10 +1,11 @@
 ---
 title: Arithmetic, Fractions, Percentages
 exercises:
-  - q: "Solve 25 + 30 / 4 - 12 * 2 = ?"
+  - q: "Evaluate 25 + 30 / 4 - 12 * 2"
+    kind: number
     a: "8.5"
     hint: "First write in the form of a + b - c where a = 25, b = 30 / 4 and c = 12 * 2"
-    solution: "25 + 7.5 - 24 = 8.5"
+    solution: "25 + 7.5 - 24 = 8.5 or 25 + 15 / 2 - 24 = 25 - 24 + 15 / 2 = 1 + 15 / 2 = 2 / 2 + 15 / 2 = (2 + 15) / 2 = 17 / 2"
   - q: "Solve 16 / (1 / 4) = ?"
     a: "64"
     hint: "a / (b / c) = (a * c) / b or a * (c / b)"
