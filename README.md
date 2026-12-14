@@ -32,7 +32,7 @@ Matrices: `[[1,2],[3,4]]`, vectors: `[1,2,3]`.
 Translations: same path under `omath/data/lessons/<lang>/` (e.g. `tr`, `az`, `ru`).
 
 ## Status
-Roadmap: 12 tracks, ~50 modules. Written so far: 5 lessons (+1 Turkish). Help wanted on everything else.
+Roadmap: 12 tracks, ~50 modules. Written so far: 5 lessons (+2 Turkish). Help wanted on everything else.
 
 ## Security note
 Answer parsing uses SymPy's `parse_expr` (uses `eval`). Fine for a local learning tool; do not expose it as a web service as is.
