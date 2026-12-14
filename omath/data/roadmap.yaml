@@ -1,0 +1,76 @@
+# Full curriculum map. A module becomes "ready" when its lesson file exists.
+# id = <track>/<lesson-file-name>. Add a lesson: create data/lessons/en/<id>.md
+tracks:
+  - title: "0. Foundations"
+    modules:
+      - {id: foundations/arithmetic, title: "Arithmetic, fractions, percentages"}
+      - {id: foundations/logic-and-proofs, title: "Logic, sets, how to read a proof"}
+      - {id: foundations/functions-and-graphs, title: "Functions and graphs"}
+  - title: "1. Algebra"
+    modules:
+      - {id: algebra/linear-equations, title: "Linear equations"}
+      - {id: algebra/quadratics, title: "Quadratics and factoring"}
+      - {id: algebra/exponents-logs, title: "Exponents and logarithms"}
+      - {id: algebra/polynomials, title: "Polynomials"}
+  - title: "2. Geometry and Trigonometry"
+    modules:
+      - {id: geometry/euclidean, title: "Euclidean geometry"}
+      - {id: geometry/trigonometry, title: "Trigonometry"}
+      - {id: geometry/analytic, title: "Analytic geometry"}
+  - title: "3. Calculus"
+    modules:
+      - {id: calculus/limits, title: "Limits and continuity"}
+      - {id: calculus/derivative-power-rule, title: "Derivatives I - definition and power rule"}
+      - {id: calculus/chain-product-rules, title: "Derivatives II - product, quotient, chain"}
+      - {id: calculus/applications-of-derivatives, title: "Applications - extrema, related rates"}
+      - {id: calculus/integrals, title: "Integrals and the Fundamental Theorem"}
+      - {id: calculus/series, title: "Sequences, series, Taylor"}
+      - {id: calculus/multivariable, title: "Multivariable calculus - gradient, multiple integrals"}
+      - {id: calculus/vector-calculus, title: "Vector calculus - Green, Stokes, divergence"}
+  - title: "4. Linear Algebra"
+    modules:
+      - {id: linear-algebra/vectors-dot-product, title: "Vectors and dot product"}
+      - {id: linear-algebra/matrix-multiplication, title: "Matrices and multiplication"}
+      - {id: linear-algebra/systems-elimination, title: "Systems and Gaussian elimination"}
+      - {id: linear-algebra/vector-spaces, title: "Vector spaces, basis, dimension"}
+      - {id: linear-algebra/eigen, title: "Eigenvalues and eigenvectors"}
+      - {id: linear-algebra/svd, title: "SVD and PCA"}
+  - title: "5. Differential Equations"
+    modules:
+      - {id: ode/first-order, title: "First-order ODEs"}
+      - {id: ode/linear-systems, title: "Linear systems of ODEs"}
+      - {id: ode/pde-intro, title: "Intro to PDEs"}
+  - title: "6. Probability and Statistics"
+    modules:
+      - {id: probability/basics, title: "Probability basics, Bayes"}
+      - {id: probability/distributions, title: "Random variables and distributions"}
+      - {id: probability/statistics, title: "Estimation and hypothesis testing"}
+  - title: "7. Discrete Math and Number Theory"
+    modules:
+      - {id: discrete/combinatorics, title: "Counting and combinatorics"}
+      - {id: discrete/graph-theory, title: "Graph theory"}
+      - {id: discrete/number-theory, title: "Number theory and modular arithmetic"}
+  - title: "8. Optimization"
+    modules:
+      - {id: optimization/gradient-descent, title: "Gradient descent"}
+      - {id: optimization/convexity, title: "Convexity"}
+      - {id: optimization/lagrange-kkt, title: "Constrained optimization - Lagrange, KKT"}
+      - {id: optimization/linear-programming, title: "Linear programming and duality"}
+  - title: "9. Analysis"
+    modules:
+      - {id: analysis/real-analysis, title: "Real analysis - epsilon-delta, compactness"}
+      - {id: analysis/measure-theory, title: "Measure theory and Lebesgue integral"}
+      - {id: analysis/complex-analysis, title: "Complex analysis"}
+      - {id: analysis/functional-analysis, title: "Functional analysis"}
+  - title: "10. Abstract Algebra and Topology"
+    modules:
+      - {id: abstract/groups, title: "Groups"}
+      - {id: abstract/rings-fields, title: "Rings and fields, Galois theory"}
+      - {id: abstract/topology, title: "Point-set topology"}
+      - {id: abstract/algebraic-topology, title: "Algebraic topology"}
+  - title: "11. Applied and Computational"
+    modules:
+      - {id: applied/numerical-methods, title: "Numerical methods"}
+      - {id: applied/information-theory, title: "Information theory"}
+      - {id: applied/math-for-ml, title: "Mathematics for machine learning"}
+      - {id: applied/quantum-math, title: "Mathematics of quantum computing"}
