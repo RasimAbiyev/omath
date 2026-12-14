@@ -51,17 +51,39 @@ There are five basic operations: Addition (`+`), Subtraction (`-`), Multiplicati
   * `(a ^ n) * (a ^ m) = a ^ (n + m)`
   * `(a ^ n) / (a ^ m) = a ^ (n - m)`
   * `a ^ (-n) = 1 / (a ^ n)` (proof: `a ^ (-n) = a ^ (0 - n) = (a ^ 0) / (a ^ n) = 1 / (a ^ n)`)
+  * Taking n(th) root of a number is equal to taking 1 / n(th) power of that number.
 
-## The Order of Operations (PEMDAS) rule
+## The Order of Operations (PEMDAS) Rule
 
+We use this rule when evaluating a mathematical expression that involves the 5 basic operations:
 
+* **P (Parentheses):** First, look for parentheses and evaluate the expressions inside them.
+* **E (Exponents):** Next, evaluate exponents (powers) and roots (note that an $n$-th root is the `1/n`-th power).
+* **M or D (Multiplication or Division):** Perform multiplications and divisions from left to right. Pay close attention to which terms are in the **numerator** and which are in the **denominator**:
+  * For example, consider `a / b * c`. Here, `a` and `c` are in the numerator, while `b` is in the denominator.
+  * Written using multiplication as a common operator: `a / b * c = (a / 1) * (1 / b) * (c / 1) = (a * c) / b`.
+  * Another example, `a / b * c / d = (a / 1) * (1 / b) * (c / 1) * (1 / d) = (a * c) / (b * d)`
+  * Another example, `a / b / c` From left to right: devide a to b, then divide to c  `a / b / c = (a / b) / c = (a / b) * (1 / c) = a / (b * c) `
+  * Another example `a * b / c = (a * b) / c` or  `a * (b / c)` or `(a / c) * b` Use the one which you can simplify.
+* **A or S (Addition or Subtraction):** Perform additions and subtractions from left to right (though you can use the **commutative property**, `a + b = b + a`, wherever it simplifies calculation).
+  * For example, if you add all positive numbers first and then subtract the negative ones, the intermediate sum grows large before shrinking. Instead, you can pair a positive and a negative number to work with smaller values:
+  * `180 + 190 - 170 - 30 = (180 - 170) + (190 - 30) = 10 + 160 = 170`
 
 ## Example
-Solve `3x + 5 = 20`
+Evlauate `5 + 3 ^ 2 * 4 + 18 / (2 + 4) * 2 - 2 ^ (6 - 2 * 2)`
+1. First work with parentheses, `(2 + 4 = 6)` and `(6 - 2 * 2)`
+2. The second parantheses `(6 - 2 * 2)` includes both a multiplication and a subtraction. Give priority to multiplication `2 * 2 = 4` then subtraction `(6 - 4 = 2)`
+3. Now, rewrite the expression as `5 + 3 ^ 2 * 4 + 18 / 6 * 2 - 2 ^ 2`
+4. Now, go on with exponents (or powers): `3 ^ 2 = 3 * 3 = 9` and `2 ^ 2 = 2 * 2 = 4`
+5. Now, rewrite the expression as `5 + 9 * 4 + 18 / 6 * 2 - 4`
+6. Now comes the multiplication and division part: `9 * 4 = 36` and `18 / 6 * 2 = 3 * 2 = 6`
+7. Rewrite the expression as `5 + 36 + 6 - 4`
+8. Add or subtract from left to right or use commutative property `a + b = b + a` if necessary (the numbers are small, so not necessary here):
+  8.1. `5 + 36 = 41`
+  8.2. `41 + 6 = 47`
+  8.3. `47 - 4 = 43`
 
-1. Subtract 5 from both sides: `3x = 15`
-2. Divide both sides by 3: `x = 5`
-3. Check: `3*5 + 5 = 20` ✔
+
 
 ## General form
 `a*x + b = c`  gives  `x = (c - b) / a`  (when `a != 0`).
